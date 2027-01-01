@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Packaging output
+build/
+dist/
+
+# User settings and local edit data
+settings.json
+VS_Edit_Logs/
+job_config.json
+build_edit.jsx
+build_log*.txt
+*_dump.json
+*.aep
+*.aepx
+*.log
